@@ -1,0 +1,6 @@
+jupyter
+ipykernel
+PyYAML==6.0.2
+matplotlib==3.9.4
+tensorflow==2.18.0
+fastapi==0.135.2

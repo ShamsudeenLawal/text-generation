@@ -1,0 +1,8 @@
+padding: pre
+sequence_length: 120
+
+embedding_dim: 100
+lstm_units: 150
+learning_rate: 0.01
+
+epochs: 45

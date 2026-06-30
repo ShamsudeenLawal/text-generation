@@ -1,0 +1,7 @@
+data_ingestion:
+  data_source_id: 15UqmiIm0xwh9mt0IYq2z3jHaauxQSTQT
+
+serialization:
+  artifacts_dir: models
+  model_filename: model.keras
+  tokenizer_filename: tokenizer.json
